@@ -2,6 +2,8 @@
 ## Available projects
 The following list contains projects that were pitched to the class on 2016-04-05. Only these projects are available for teams.
 
+The notes for each of these projects are almost certainly incomplete and were hastily taken during the presentations. Links to the proposals will be coming.
+
 1. [[PHY201 problem solver]] (Nik O'Brien)
 2. [[Dark matter and the galactic curve problem]] (Alex Warren)
 3. [[Synthesizer in Python]] (Charles Fortune)
